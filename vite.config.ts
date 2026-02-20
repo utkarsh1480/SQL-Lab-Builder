@@ -37,4 +37,10 @@ export default defineConfig({
       deny: ["**/.*"],
     },
   },
+  worker: {
+    format: "es",
+  },
+  optimizeDeps: {
+    exclude: ["@electric-sql/pglite"],
+  },
 });
